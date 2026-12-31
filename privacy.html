@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — تطبيق حرفي (HRAIFI) | Politique de confidentialité</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0d47a1;
+      --accent: #f59e0b;
+      --danger: #b91c1c;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cairo', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, #0d47a1 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 12px;
+      border-radius: 18px;
+      background: var(--accent);
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      font-weight: 800;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+    header h1 { margin: 0; font-size: 26px; font-weight: 800; }
+    header p { margin: 6px 0 18px; font-size: 14px; color: #dbeafe; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px;
+      border-radius: 12px;
+    }
+    .lang-btn {
+      border: none;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      background: transparent;
+      color: #ffffff;
+      transition: 0.2s;
+    }
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--primary);
+    }
+    main {
+      max-width: 860px;
+      margin: -20px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 10px 25px -10px rgba(15, 23, 42, 0.08);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 19px;
+      margin-top: 26px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #eff6ff;
+      padding-bottom: 6px;
+    }
+    h2:first-of-type { margin-top: 0; }
+    p, li { font-size: 15px; color: #1e293b; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .delete-box {
+      margin-top: 28px;
+      background: #fef2f2;
+      border: 1.5px solid #fecaca;
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .delete-box h2 {
+      color: var(--danger);
+      border-bottom-color: #fecaca;
+      margin-top: 0;
+    }
+    .btn-delete {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--danger);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .btn-delete:hover { opacity: 0.92; }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">⚡</div>
+    <h1>حرفي - HRAIFI</h1>
+    <p>سياسة الخصوصية وحماية البيانات | Politique de confidentialité</p>
+    <div class="lang-switch">
+      <button id="btnAr" class="lang-btn active" onclick="setLang('ar')">العربية</button>
+      <button id="btnFr" class="lang-btn" onclick="setLang('fr')">Français</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== النسخة العربية ===================== -->
+    <div id="contentAr" class="card" dir="rtl">
+      <span class="badge">آخر تحديث: 31 ديسمبر 2026 — المطوّر: HAKMI Dev</span>
+
+      <h2>1. مقدمة</h2>
+      <p>
+        يحترم تطبيق <strong>حرفي - HRAIFI</strong> (المطوّر من طرف <strong>HAKMI Dev</strong>، معرف الحزمة: <code>com.hakmidev.hraifi</code>) خصوصية جميع المستخدمين (الكهربائيين المعتمدين، الزبائن، والشركات في الجزائر). توضّح هذه السياسة كيفية جمع بياناتك واستخدامها وحمايتها عند استخدامك للتطبيق.
+      </p>
+
+      <h2>2. البيانات التي نقوم بجمعها</h2>
+      <ul>
+        <li><strong>بيانات الحساب والملف الشخصي:</strong> الاسم الكامل، البريد الإلكتروني، رقم الهاتف، الولاية، البلدية، والعنوان، والتخصص المهني وسنوات الخبرة للكهربائيين.</li>
+        <li><strong>وثائق التحقق المهنية (للكهربائيين فقط):</strong> صورة الدبلوم أو الشهادة المهنية وبطاقة الحرفي أو بطاقة التحقق، وتُستخدم حصراً للتحقق من هوية وكفاءة الكهربائي ولا تُعرض للعامة.</li>
+        <li><strong>الموقع الجغرافي (GPS):</strong> نستخدم إحداثيات الموقع الدقيقة لعرض أقرب الكهربائيين الموثقين على الخريطة، وحساب المسافة بالكيلومتر، وتسهيل وصول الكهربائي إلى موقع العمل أو الشركة.</li>
+        <li><strong>الكاميرا والصور والصوت:</strong> تُستخدم الكاميرا والميكروفون ومعرض الصور لالتقاط صور الدبلوم، صور الأعطال الكهربائية لطلب السعر المبدئي، صور معرض أعمال الكهربائي، وإجراء الدردشة ومكالمات الفيديو المباشرة لمعاينة الأعطال.</li>
+        <li><strong>الدفع الإلكتروني (Chargily Pay):</strong> تتم جميع عمليات دفع اشتراك الحرفي (500 دج) عبر بوابة الدفع الرسمية <strong>Chargily Pay</strong> (البطاقة الذهبية EDAHABIA و CIB). لا يقوم تطبيق حرفي بجمع أو تخزين أرقام بطاقاتك البنكية أو البريدية مطلقاً.</li>
+      </ul>
+
+      <h2>3. كيف نستخدم بياناتك؟</h2>
+      <ul>
+        <li>توصيل الزبائن والشركات بأقرب الكهربائيين المختصين والموثقين في ولايتهم.</li>
+        <li>تمكين طلبات التسعير المبدئي، الدردشة المباشرة، ومكالمات الفيديو لمعاينة الأعطال.</li>
+        <li>التحقق من الدبلومات، تفعيل الاشتراكات والفترة التجريبية، وإرسال إشعارات التطبيق.</li>
+        <li>حماية المنصة من الاحتيال والشكاوى والمخالفات وحظر الحسابات المسيئة.</li>
+      </ul>
+
+      <h2>4. تخزين البيانات وأمانها</h2>
+      <p>
+        يتم تخزين جميع البيانات بشكل مشفّر وآمن عبر خوادم <strong>Google Firebase (Cloud Firestore & Firebase Authentication)</strong> باستخدام بروتوكول التشفير HTTPS/TLS أثناء النقل. نحن <strong>لا نبيع ولا نؤجّر</strong> بياناتك الشخصية لأي طرف ثالث.
+      </p>
+
+      <h2>5. خصوصية الأطفال</h2>
+      <p>
+        تطبيق <strong>حرفي - HRAIFI</strong> مخصص للبالغين (18 سنة فما فوق) والمهنيين وأصحاب المنازل والشركات، ولا نجمع عمداً أي بيانات شخصية من الأطفال دون سن 13 عاماً.
+      </p>
+
+      <div id="delete-account" class="delete-box">
+        <h2>6. حذف الحساب والبيانات (Account & Data Deletion)</h2>
+        <p>
+          يحق لك في أي وقت طلب حذف حسابك وجميع بياناتك الشخصية وصورك ووثائقك بشكل نهائي من خوادم تطبيق <strong>حرفي - HRAIFI</strong>. لطلب حذف الحساب، أرسل رسالة من بريدك المسجل في التطبيق إلى البريد الإلكتروني الرسمي للدعم وسنقوم بحذف كافة بياناتك خلال <strong>48 ساعة</strong> (باستثناء السجلات المحاسبية أو سجلات الحظر الأمني إن وُجدت).
+        </p>
+        <a class="btn-delete" href="mailto:harakcartoon@gmail.com?subject=طلب%20حذف%20حساب%20حرفي%20HRAIFI&body=مرحباً%20إدارة%20حرفي،%20أرجو%20حذف%20حسابي%20وجميع%20بياناتي%20المرتبطة%20بهذا%20البريد%20الإلكتروني.">
+          🗑️ إرسال طلب حذف الحساب الآن (harakcartoon@gmail.com)
+        </a>
+      </div>
+
+      <h2>7. اتصل بنا</h2>
+      <p>
+        لأي استفسار حول سياسة الخصوصية أو حماية بياناتك، يرجى التواصل مع المطوّر <strong>HAKMI Dev</strong> عبر البريد الإلكتروني:
+        <a href="mailto:harakcartoon@gmail.com">harakcartoon@gmail.com</a>
+      </p>
+    </div>
+
+    <!-- ===================== Version Française ===================== -->
+    <div id="contentFr" class="card hidden" dir="ltr">
+      <span class="badge">Dernière mise à jour : 31 Décembre 2026 — Développeur : HAKMI Dev</span>
+
+      <h2>1. Introduction</h2>
+      <p>
+        L'application <strong>حرفي - HRAIFI</strong> (développée par <strong>HAKMI Dev</strong>, identifiant : <code>com.hakmidev.hraifi</code>) respecte la vie privée de tous ses utilisateurs (électriciens qualifiés, clients particuliers et entreprises en Algérie). Cette politique explique quelles données sont collectées, comment elles sont utilisées et protégées.
+      </p>
+
+      <h2>2. Données collectées</h2>
+      <ul>
+        <li><strong>Informations de compte :</strong> Nom complet, adresse e-mail, numéro de téléphone, wilaya, commune, adresse, ainsi que la spécialité et l'expérience des électriciens.</li>
+        <li><strong>Documents de vérification (électriciens uniquement) :</strong> Photo du diplôme et de la carte professionnelle/d'identité. Ces documents servent exclusivement à la vérification administrative et ne sont jamais rendus publics.</li>
+        <li><strong>Localisation (GPS) :</strong> Utilisée pour afficher les électriciens les plus proches sur la carte, calculer les distances en kilomètres et guider l'électricien vers le lieu d'intervention.</li>
+        <li><strong>Caméra, photos et microphone :</strong> Utilisés pour photographier les diplômes, envoyer des photos de pannes pour devis, enrichir le portfolio de l'électricien et effectuer des discussions ou appels vidéo en direct.</li>
+        <li><strong>Paiements (Chargily Pay) :</strong> Les abonnements (500 DZD) sont traités de manière sécurisée par <strong>Chargily Pay</strong> (EDAHABIA / CIB). HRAIFI ne collecte ni ne stocke aucune donnée bancaire.</li>
+      </ul>
+
+      <h2>3. Utilisation des données</h2>
+      <ul>
+        <li>Mettre en relation les clients/entreprises avec les électriciens certifiés les plus proches.</li>
+        <li>Gérer les demandes de devis, la messagerie instantanée et les appels vidéo.</li>
+        <li>Vérifier les profils professionnels, activer les périodes d'essai/abonnements et envoyer des notifications.</li>
+        <li>Assurer la sécurité de la plateforme, traiter les signalements et bloquer les comptes abusifs.</li>
+      </ul>
+
+      <h2>4. Sécurité et stockage</h2>
+      <p>
+        Les données sont hébergées et sécurisées sur <strong>Google Firebase (Cloud Firestore & Authentication)</strong> avec chiffrement en transit (HTTPS/TLS). Nous ne vendons ni ne partageons jamais vos données personnelles à des tiers à des fins commerciales.
+      </p>
+
+      <h2>5. Confidentialité des enfants</h2>
+      <p>
+        HRAIFI est destiné aux utilisateurs majeurs (18 ans et plus). Nous ne collectons pas sciemment de données personnelles d'enfants de moins de 13 ans.
+      </p>
+
+      <div class="delete-box">
+        <h2>6. Suppression du compte et des données (Account Deletion)</h2>
+        <p>
+          Vous pouvez demander à tout moment la suppression définitive de votre compte et de l'ensemble de vos données personnelles et photos sur <strong>HRAIFI</strong>. Envoyez un e-mail depuis l'adresse associée à votre compte ; la suppression est effectuée sous <strong>48 heures</strong>.
+        </p>
+        <a class="btn-delete" href="mailto:harakcartoon@gmail.com?subject=Demande%20de%20suppression%20de%20compte%20HRAIFI&body=Bonjour%20HAKMI%20Dev,%20je%20souhaite%20supprimer%20d%C3%A9finitivement%20mon%20compte%20et%20mes%20donn%C3%A9es%20HRAIFI.">
+          🗑️ Demander la suppression du compte (harakcartoon@gmail.com)
+        </a>
+      </div>
+
+      <h2>7. Contact</h2>
+      <p>
+        Pour toute question relative à la confidentialité, contactez <strong>HAKMI Dev</strong> à l'adresse :
+        <a href="mailto:harakcartoon@gmail.com">harakcartoon@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      © 2026 HAKMI Dev — حرفي (HRAIFI) Algeria. جميع الحقوق محفوظة.
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const ar = document.getElementById('contentAr');
+      const fr = document.getElementById('contentFr');
+      const btnAr = document.getElementById('btnAr');
+      const btnFr = document.getElementById('btnFr');
+      if (lang === 'fr') {
+        ar.classList.add('hidden');
+        fr.classList.remove('hidden');
+        btnFr.classList.add('active');
+        btnAr.classList.remove('active');
+        document.documentElement.lang = 'fr';
+        document.documentElement.dir = 'ltr';
+      } else {
+        fr.classList.add('hidden');
+        ar.classList.remove('hidden');
+        btnAr.classList.add('active');
+        btnFr.classList.remove('active');
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+      }
+    }
+  </script>
+</body>
+</html>
